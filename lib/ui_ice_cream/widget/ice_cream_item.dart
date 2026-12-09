@@ -62,7 +62,7 @@ class IceCreamItem extends StatelessWidget {
                             itemSize: 14,
                             allowHalfRating: true,
                             initialRating: iceCream.rate,
-                            ratingWidget: RatingWidget(
+                            items: RatingItems(
                               full: Icon(Icons.star, color: foreground),
                               half: Icon(Icons.star_half, color: foreground),
                               empty: Icon(Icons.star_border, color: foreground),
